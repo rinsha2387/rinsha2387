@@ -1,121 +1,68 @@
 <div align="center">
 
 <a href="https://github.com/rinsha2387">
-  <img src="./dark.svg" width="100%" alt="Fathima Rinsha — MERN Stack Developer">
+  <img src="./dark.svg" width="100%" alt="Fathima Rinsha, MERN Stack Developer">
 </a>
 
+# Fathima Rinsha
+**MERN Stack Developer** from Malappuram, Kerala
 
-
-
-Fathima Rinsha
-MERN Stack Developer • AI Explorer • Full-Stack Builder
-<p>
-  <img src="https://img.shields.io/badge/MERN-Stack-00C896?style=for-the-badge&logo=react&logoColor=white" alt="MERN Stack"/>
-</p>
-
-<p>
-  <a href="https://github.com/rinsha2387">
-    <img src="https://img.shields.io/badge/GitHub-rinsha2387-0B0F0D?style=flat-square&logo=github&logoColor=00FF9C" alt="GitHub"/>
-  </a>
-  <a href="mailto:rinsha2387@gmail.com">
-    <img src="https://img.shields.io/badge/Email-rinsha2387%40gmail.com-0B0F0D?style=flat-square&logo=gmail&logoColor=00FF9C" alt="Email"/>
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rinsha--c-0A66C2?style=flat-square)](https://linkedin.com/in/rinsha-c)
+[![Email](https://img.shields.io/badge/Email-rinsha2387%40gmail.com-0B0F0D?style=flat-square&logo=gmail&logoColor=00FF9C)](mailto:rinsha2387@gmail.com)
 
 </div>
 
-🚀 About Me
-👋 Hi, I'm Rinsha!
-I'm a MERN Stack Developer passionate about building modern web applications and turning ideas into real-world projects.
-- 💻 Building with React, Node.js, Express.js & MongoDB
-- 🧠 Exploring AI and intelligent application development
-- 📚 Always learning and improving my development skills
-- 🚀 Focused on creating practical, modern and user-friendly applications
-⚡ What I'm Focused On
-<table>
-<tr>
-<td width="33%" align="center">
+## 👋 About Me
+I build full-stack web applications with React, Node.js, Express and MongoDB. I work with REST APIs, JWT authentication, role-based access and database design. I am looking for a **fresher MERN Stack Developer role**.
 
-🤖 AI
-Exploring AI-powered applications and intelligent development workflows.
-</td>
-<td width="33%" align="center">
+## 🚀 Projects
 
-🌐 MERN
-Building full-stack applications with React, Node.js, Express & MongoDB.
-</td>
-<td width="33%" align="center">
+### 📊 AI Student Analytics
+*Oct 2026 – Dec 2026*
 
-🛠️ Full Stack
-Turning ideas into complete, functional and scalable projects.
-</td>
-</tr>
-</table>
+Analyses attendance, exam marks and fee data from uploaded datasets.
 
-🧩 Tech Stack
-Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=js,html,css,ts" alt="Languages"/>
-</p>
+- 51 API endpoints for authentication, dataset handling, analysis and more
+- JWT authentication with 3 roles: admin, manager and sales
+- Student insights generated with the Google Gemini API
+- Reusable React components and dashboards with Context API
 
-Frameworks & Libraries
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind,bootstrap,vite" alt="Frameworks and libraries"/>
-</p>
+**Stack:** React, Vite, Tailwind CSS, Node.js, Express.js, MongoDB Atlas, Multer, XLSX, Gemini API, Brevo
 
-Database & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,aws,vercel,git,github,postman,npm" alt="Database and tools"/>
-</p>
+[Live Demo](https://ai-student-analytics-api.vercel.app) | [Source Code](https://github.com/rinsha2387/AI-student-analytics-)
 
-Also working with: Cloudinary • JWT • Chart.js • EJS
-🌟 Featured Project
-🔄 SkillSwap
-A web project built with the MERN ecosystem.
-<p>
-  <a href="https://github.com/rinsha2387/SkillSwap">
-    <img src="https://img.shields.io/badge/📂%20Source%20Code-View%20on%20GitHub-00C896?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
-  </a>
-  <a href="https://skilltrade.store/auth/login">
-    <img src="https://img.shields.io/badge/🚀%20Live%20Demo-Open%20Project-00A878?style=for-the-badge" alt="Live Demo"/>
-  </a>
-</p>
+### 🔄 SkillSwap
+*May 2026 – Jul 2026*
 
-📊 GitHub Activity
+A skill-exchange web app with swap requests, scheduling and communication.
 
+- 64 Express route handlers, including 6 JSON API endpoints
+- JWT authentication and bcrypt password hashing, with user and admin roles
+- Cashfree API integration using Axios
+
+**Stack:** Node.js, Express 5, EJS, MongoDB, Socket.IO, Cloudinary, Nodemailer, AWS
+
+[Live Demo](https://skilltrade.store) | [Source Code](https://github.com/rinsha2387/SkillSwap)
+
+## 🧩 Tech Stack
+**Frontend**<br>
+<img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,bootstrap,vite" alt="React, JavaScript, HTML, CSS, Tailwind, Bootstrap, Vite">
+
+**Backend and Database**<br>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Node.js, Express, MongoDB">
+
+**Tools**<br>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,npm,aws,vercel" alt="Git, GitHub, Postman, VS Code, npm, AWS, Vercel">
+
+**Also:** EJS, React Router, Context API, JWT, bcrypt, Axios, Mongoose, Render, GoDaddy
+
+## 💼 Experience and Education
+- **MERN Stack Intern**, Self Stack
+- **MERN Stack Course**, Self Stack
+- **Plus Two**, KHMHSS Valakkulam (2023 – 2025)
+
+## 📊 GitHub Activity
 <div align="center">
-
-<a href="https://github.com/rinsha2387">
-  <img height="170"
-       src="https://github-readme-stats.vercel.app/api?username=rinsha2387&show_icons=true&hide_border=true&theme=transparent&title_color=00FF9C&icon_color=00C896&text_color=94A3B8&rank_icon=github"
-       alt="Rinsha's GitHub Stats"/>
-</a>
-
-<a href="https://github.com/rinsha2387">
-  <img height="170"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=rinsha2387&layout=compact&hide_border=true&theme=transparent&title_color=00FF9C&text_color=94A3B8&langs_count=8"
-       alt="Top Languages"/>
-</a>
-
-<br><br>
-
-<a href="https://github.com/rinsha2387">
-  <img src="https://streak-stats.demolab.com/?user=rinsha2387&hide_border=true&background=00000000&ring=00FF9C&fire=00C896&currStreakLabel=00FF9C&sideLabels=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=64748B"
-       alt="GitHub Streak"/>
-</a>
-
-</div
-
-📫 Let's Connect
-<div >
-
-<p>
-  <a href="https://github.com/rinsha2387">
-    <img src="https://img.shields.io/badge/GitHub-Profile-0B0F0D?style=for-the-badge&logo=github&logoColor=00FF9C" alt="GitHub Profile"/>
-  </a>
-  <a href="mailto:rinsha2387@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-0B0F0D?style=for-the-badge&logo=gmail&logoColor=00FF9C" alt="Email Contact"/>
-  </a>
-</p>
-
-💚 Building. Learning. Improving. 
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rinsha2387&layout=compact&hide_border=true&theme=transparent&title_color=00C896&text_color=94A3B8" alt="Top languages">
+  <img height="170" src="https://streak-stats.demolab.com/?user=rinsha2387&hide_border=true&background=00000000&ring=00FF9C&fire=00C896&currStreakLabel=00C896&sideLabels=94A3B8&currStreakNum=00C896&sideNums=00C896&dates=64748B" alt="GitHub streak">
+</div>
